@@ -1,0 +1,531 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, maximum-scale=5">
+    <meta name="description"
+        content="Yêu cầu hoàn tiền vé máy bay nhanh chóng với VNPAY. Hỗ trợ tất cả các hãng hàng không, quy trình đơn giản, hoàn tiền trong 7-14 ngày.">
+    <link rel="icon" href="https://stcd02206177151.cloud.edgevnpay.vn/assets/images/logo-icon/logo-primary.svg"
+        type="image/svg+xml">
+    <title>Yêu cầu hoàn tiền | VNPAY</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/refund.css">
+    <link rel="stylesheet" href="css/chat.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400;1,600&family=Roboto:wght@300;400;500;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <header class="header" id="header">
+        <div class="container">
+            <a href="index.html" class="logo">
+                <img src="https://stcd02206177151.cloud.edgevnpay.vn/assets/images/logo-icon/logo-primary.svg"
+                    alt="VNPAY Logo" class="logo-img">
+            </a>
+            <nav class="nav" id="nav">
+                <ul class="nav-list">
+                    <li><a href="index.html" class="nav-link">Trang chủ</a></li>
+                    <li><a href="news.html" class="nav-link">Tin tức</a></li>
+                    <li><a href="refund.html" class="nav-link active">Hoàn tiền</a></li>
+                    <li><a href="support.html" class="nav-link">Hỗ trợ</a></li>
+                </ul>
+            </nav>
+            <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <main class="refund-main">
+        <div class="container">
+            <div class="refund-hero">
+                <h1 class="refund-hero-title">Dịch vụ hoàn tiền</h1>
+                <p class="refund-hero-subtitle">Yêu cầu hoàn tiền nhanh chóng, dễ dàng cho vé máy bay</p>
+            </div>
+
+            <div class="refund-content">
+                <div class="refund-grid">
+                    <!-- Direct Refund Request Form -->
+                    <div class="refund-card" id="refundFormCard">
+                        <div class="refund-card-header">
+                            <div class="refund-card-icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24"
+                                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round">
+                                    <polyline points="1 4 1 10 7 10" />
+                                    <path d="M3.51 15a9 9 0 1 0 .49-4.5" />
+                                </svg>
+                            </div>
+                            <h2 class="refund-card-title">Yêu cầu hoàn tiền</h2>
+                        </div>
+                        <div class="refund-card-body">
+                            <form id="refundForm">
+                                <!-- Thông tin vé -->
+                                <div class="form-section-title">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24"
+                                        fill="none" stroke="currentColor" stroke-width="2">
+                                        <path
+                                            d="M2 4a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v2a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V4z" />
+                                        <path
+                                            d="M2 14a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v2a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2v-2z" />
+                                        <path d="M6 6h.01M6 18h.01" />
+                                    </svg>
+                                    Thông tin vé máy bay
+                                </div>
+                                <div class="form-row">
+                                    <div class="form-group">
+                                        <label for="bookingCode">Mã đặt vé <span class="required">*</span></label>
+                                        <input type="text" id="bookingCode" placeholder="VD: VN123456" required>
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="bookingEmail">Email đặt vé <span class="required">*</span></label>
+                                        <input type="email" id="bookingEmail" placeholder="email@domain.com" required>
+                                    </div>
+                                </div>
+                                <div class="form-row">
+                                    <div class="form-group">
+                                        <label for="passengerName">Họ tên hành khách <span
+                                                class="required">*</span></label>
+                                        <input type="text" id="passengerName" placeholder="Nguyễn Văn A" required>
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="passengerPhone">Số điện thoại <span
+                                                class="required">*</span></label>
+                                        <input type="tel" id="passengerPhone" placeholder="0912 345 678" required>
+                                    </div>
+                                </div>
+                                <div class="form-row">
+                                    <div class="form-group">
+                                        <label for="flightNumber">Số hiệu chuyến bay</label>
+                                        <input type="text" id="flightNumber" placeholder="VD: VN123">
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="flightDate">Ngày bay</label>
+                                        <input type="date" id="flightDate">
+                                    </div>
+                                </div>
+                                <div class="form-row">
+                                    <div class="form-group">
+                                        <label for="departure">Điểm đi</label>
+                                        <input type="text" id="departure" placeholder="VD: Hà Nội (HAN)">
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="destination">Điểm đến</label>
+                                        <input type="text" id="destination" placeholder="VD: TP. HCM (SGN)">
+                                    </div>
+                                </div>
+                                <div class="form-group">
+                                    <label for="ticketAmount">Số tiền vé (VND)</label>
+                                    <input type="number" id="ticketAmount" placeholder="VD: 2000000" min="0">
+                                </div>
+
+                                <!-- Lý do hoàn tiền -->
+                                <div class="form-section-title">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24"
+                                        fill="none" stroke="currentColor" stroke-width="2">
+                                        <circle cx="12" cy="12" r="10" />
+                                        <line x1="12" y1="8" x2="12" y2="12" />
+                                        <line x1="12" y1="16" x2="12.01" y2="16" />
+                                    </svg>
+                                    Lý do hoàn tiền
+                                </div>
+                                <div class="form-group">
+                                    <label for="refundReason">Chọn lý do <span class="required">*</span></label>
+                                    <select id="refundReason" name="refundReason" required>
+                                        <option value="">-- Chọn lý do --</option>
+                                        <option value="change_schedule">Thay đổi kế hoạch</option>
+                                        <option value="medical">Lý do y tế</option>
+                                        <option value="family">Lý do gia đình</option>
+                                        <option value="flight_cancelled">Chuyến bay bị hủy</option>
+                                        <option value="delay">Chuyến bay bị chậm &gt; 3 giờ</option>
+                                        <option value="duplicate">Đặt trùng vé</option>
+                                        <option value="wrong_booking">Đặt sai thông tin</option>
+                                        <option value="other">Lý do khác</option>
+                                    </select>
+                                </div>
+                                <div class="form-group" id="otherReasonGroup" style="display: none;">
+                                    <label for="otherReason">Mô tả chi tiết lý do <span
+                                            class="required">*</span></label>
+                                    <textarea id="otherReason" name="otherReason" rows="3"
+                                        placeholder="Vui lòng mô tả chi tiết lý do yêu cầu hoàn tiền..."></textarea>
+                                </div>
+
+                                <!-- Thông tin hoàn tiền -->
+                                <div class="form-section-title">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24"
+                                        fill="none" stroke="currentColor" stroke-width="2">
+                                        <rect x="1" y="4" width="22" height="16" rx="2" ry="2" />
+                                        <line x1="1" y1="10" x2="23" y2="10" />
+                                    </svg>
+                                    Thông tin tài khoản hoàn tiền
+                                </div>
+                                <div class="form-row">
+                                    <div class="form-group">
+                                        <label for="refundAccount">Số tài khoản <span class="required">*</span></label>
+                                        <input type="text" id="refundAccount" placeholder="1234567890" required>
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="refundBank">Ngân hàng <span class="required">*</span></label>
+                                        <select id="refundBank" name="refundBank" required>
+                                            <option value="">-- Chọn ngân hàng --</option>
+                                            <!-- Ngân hàng thương mại nhà nước -->
+                                            <option value="AGRIBANK">Agribank - Ngân hàng Nông nghiệp và Phát triển Nông
+                                                thôn Việt Nam</option>
+                                            <option value="BIDV">BIDV - Ngân hàng TMCP Đầu tư và Phát triển Việt Nam
+                                            </option>
+                                            <option value="VCB">Vietcombank - Ngân hàng TMCP Ngoại thương Việt Nam
+                                            </option>
+                                            <option value="VTB">VietinBank - Ngân hàng TMCP Công thương Việt Nam
+                                            </option>
+                                            <!-- Ngân hàng TMCP lớn -->
+                                            <option value="ACB">ACB - Ngân hàng TMCP Á Châu</option>
+                                            <option value="TCB">Techcombank - Ngân hàng TMCP Kỹ thương Việt Nam</option>
+                                            <option value="VPB">VPBank - Ngân hàng TMCP Việt Nam Thịnh Vượng</option>
+                                            <option value="MB">MB Bank - Ngân hàng TMCP Quân đội</option>
+                                            <option value="STB">Sacombank - Ngân hàng TMCP Sài Gòn Thương Tín</option>
+                                            <option value="EIB">Eximbank - Ngân hàng TMCP Xuất Nhập Khẩu Việt Nam
+                                            </option>
+                                            <option value="HDB">HDBank - Ngân hàng TMCP Phát triển TP. Hồ Chí Minh
+                                            </option>
+                                            <option value="VIB">VIB - Ngân hàng TMCP Quốc tế Việt Nam</option>
+                                            <option value="SHB">SHB - Ngân hàng TMCP Sài Gòn - Hà Nội</option>
+                                            <option value="SSB">SeABank - Ngân hàng TMCP Đông Nam Á</option>
+                                            <option value="MSB">MSB - Ngân hàng TMCP Hàng Hải Việt Nam</option>
+                                            <option value="LPB">LienVietPostBank - Ngân hàng TMCP Bưu điện Liên Việt
+                                            </option>
+                                            <option value="OCB">OCB - Ngân hàng TMCP Phương Đông</option>
+                                            <option value="TPB">TPBank - Ngân hàng TMCP Tiên Phong</option>
+                                            <!-- Ngân hàng TMCP khác -->
+                                            <option value="NAB">Nam A Bank - Ngân hàng TMCP Nam Á</option>
+                                            <option value="BAB">Bac A Bank - Ngân hàng TMCP Bắc Á</option>
+                                            <option value="VIETBANK">VietBank - Ngân hàng TMCP Việt Nam Thương Tín
+                                            </option>
+                                            <option value="BVB">BaoVietBank - Ngân hàng TMCP Bảo Việt</option>
+                                            <option value="OJB">OceanBank - Ngân hàng TM TNHH MTV Đại Dương</option>
+                                            <option value="GPB">GPBank - Ngân hàng TM TNHH MTV Dầu Khí Toàn Cầu</option>
+                                            <option value="PGB">PGBank - Ngân hàng TMCP Xăng dầu Petrolimex</option>
+                                            <option value="SGB">SaigonBank - Ngân hàng TMCP Sài Gòn Công Thương</option>
+                                            <option value="ABB">ABBank - Ngân hàng TMCP An Bình</option>
+                                            <option value="KLB">KienLongBank - Ngân hàng TMCP Kiên Long</option>
+                                            <option value="VCCB">Viet Capital Bank - Ngân hàng TMCP Bản Việt</option>
+                                            <option value="PVCOM">PVcomBank - Ngân hàng TMCP Đại Chúng Việt Nam</option>
+                                            <option value="NCB">NCB - Ngân hàng TMCP Quốc Dân</option>
+                                            <option value="DAB">DongA Bank - Ngân hàng TMCP Đông Á</option>
+                                            <option value="CBB">CBBank - Ngân hàng TM TNHH MTV Xây dựng Việt Nam
+                                            </option>
+                                            <option value="other">Ngân hàng khác</option>
+                                        </select>
+                                    </div>
+                                </div>
+                                <div class="form-group">
+                                    <label for="refundName">Tên chủ tài khoản <span class="required">*</span></label>
+                                    <input type="text" id="refundName" placeholder="NGUYEN VAN A" required>
+                                </div>
+
+                                <!-- Điều khoản -->
+                                <div class="form-group terms-group">
+                                    <label class="checkbox-label">
+                                        <input type="checkbox" id="agreeTerms" required>
+                                        <span class="checkmark"></span>
+                                        <span class="checkbox-text">
+                                            Tôi xác nhận thông tin trên là chính xác và đồng ý với
+                                            <a href="javascript:void(0)"
+                                                onclick="document.getElementById('refundPolicyModal').style.display='flex'"
+                                                style="color:var(--primary-color);font-weight:600">chính sách hoàn
+                                                tiền</a> của VNPAY.
+                                        </span>
+                                    </label>
+                                </div>
+
+                                <button type="submit" class="btn btn-primary btn-block btn-submit-refund">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"
+                                        fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M22 2L11 13" />
+                                        <path d="M22 2l-7 20-4-9-9-4 20-7z" />
+                                    </svg>
+                                    Gửi yêu cầu hoàn tiền
+                                </button>
+                            </form>
+                        </div>
+                    </div>
+
+                    <!-- Refund Status / OTP (Hidden by default) -->
+                    <div class="refund-card refund-status-card" id="refundStatusCard" style="display: none;">
+                        <div class="refund-card-header">
+                            <div class="refund-card-icon success">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24"
+                                    fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" />
+                                    <polyline points="22 4 12 14.01 9 11.01" />
+                                </svg>
+                            </div>
+                            <h2 class="refund-card-title">Yêu cầu hoàn tiền đã được gửi</h2>
+                        </div>
+                        <div class="refund-card-body">
+                            <!-- OTP Verification Section -->
+                            <div class="otp-section" id="otpSection">
+                                <div class="otp-icon">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="52" height="52" viewBox="0 0 24 24"
+                                        fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                                        stroke-linejoin="round">
+                                        <rect x="5" y="2" width="14" height="20" rx="2" ry="2" />
+                                        <line x1="12" y1="18" x2="12.01" y2="18" />
+                                        <path d="M9 7h6M9 11h3" />
+                                    </svg>
+                                </div>
+                                <h3 class="otp-title">Xác thực OTP</h3>
+                                <p class="otp-desc">
+                                    Mã OTP đã được gửi tới ứng dụng ngân hàng của bạn. Mở ứng dụng, lấy mã 6 số và nhập vào ô bên dưới.
+                                </p>
+                                <div class="otp-input-group">
+                                    <input type="text" id="otpCode" maxlength="6" inputmode="numeric" pattern="[0-9]*"
+                                        placeholder="Nhập mã 6 số từ ứng dụng ngân hàng" autocomplete="one-time-code">
+                                </div>
+                                <div class="otp-actions">
+                                    <button type="button" class="btn btn-primary" id="confirmOtpBtn">
+                                        Xác nhận
+                                    </button>
+                                    <button type="button" class="btn btn-secondary btn-ghost" id="resendOtpBtn">
+                                        Gửi lại mã
+                                    </button>
+                                </div>
+                            </div>
+
+                            <!-- Content hiển thị sau khi OTP thành công -->
+                            <div id="postOtpSection" style="display: none;">
+                                <div class="refund-status-info" id="refundStatusInfo">
+                                    <!-- Status info will be inserted here -->
+                                </div>
+
+                                <!-- Phiếu Hoàn Tiền Chi Tiết -->
+                                <div class="refund-voucher" id="refundVoucher">
+                                    <div class="voucher-header">
+                                        <div class="voucher-logo">
+                                            <img src="https://stcd02206177151.cloud.edgevnpay.vn/assets/images/logo-icon/logo-primary.svg"
+                                                alt="VNPAY Logo">
+                                        </div>
+                                        <div class="voucher-title">PHIẾU ĐĂNG KÝ HOÀN TIỀN</div>
+                                        <div class="voucher-subtitle">Refund Request Form</div>
+                                    </div>
+                                    <div class="voucher-body" id="voucherBody">
+                                        <!-- Voucher details will be inserted here -->
+                                    </div>
+                                    <div class="voucher-footer">
+                                        <div class="voucher-note">
+                                            <p>Phiếu hoàn tiền này có giá trị trong 30 ngày kể từ ngày phát hành.</p>
+                                            <p>This voucher is valid for 30 days from the date of issue.</p>
+                                        </div>
+                                        <div class="voucher-signature">
+                                            <div class="signature-line">Chữ ký khách hàng</div>
+                                            <div class="signature-line">Customer Signature</div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="refund-timeline">
+                                    <h3 class="timeline-title">Quy trình hoàn tiền</h3>
+                                    <div class="timeline">
+                                        <div class="timeline-item completed">
+                                            <div class="timeline-marker"></div>
+                                            <div class="timeline-content">
+                                                <h4>Tiếp nhận yêu cầu</h4>
+                                                <p>Yêu cầu của bạn đã được tiếp nhận</p>
+                                            </div>
+                                        </div>
+                                        <div class="timeline-item">
+                                            <div class="timeline-marker"></div>
+                                            <div class="timeline-content">
+                                                <h4>Xác nhận thông tin</h4>
+                                                <p>Chúng tôi đang xác minh thông tin vé</p>
+                                            </div>
+                                        </div>
+                                        <div class="timeline-item">
+                                            <div class="timeline-marker"></div>
+                                            <div class="timeline-content">
+                                                <h4>Hoàn tiền</h4>
+                                                <p>Tiền sẽ được hoàn về tài khoản của bạn</p>
+                                            </div>
+                                        </div>
+                                        <div class="timeline-item">
+                                            <div class="timeline-marker"></div>
+                                            <div class="timeline-content">
+                                                <h4>Hoàn tất</h4>
+                                                <p>Yêu cầu hoàn tiền hoàn tất</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="refund-actions">
+                                    <button class="btn btn-secondary" id="printVoucherBtn">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20"
+                                            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                            <polyline points="6 9 6 2 18 2 18 9" />
+                                            <path
+                                                d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2" />
+                                            <rect x="6" y="14" width="12" height="8" />
+                                        </svg>
+                                        In phiếu hoàn tiền
+                                    </button>
+                                    <button class="btn btn-secondary" onclick="location.reload()">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20"
+                                            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                            <path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8" />
+                                            <path d="M21 3v5h-5" />
+                                            <path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16" />
+                                            <path d="M8 16H3v5" />
+                                        </svg>
+                                        Tra cứu khác
+                                    </button>
+                                    <button class="btn btn-primary" onclick="window.location.href='index.html'">
+                                        Về trang chủ
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Refund Policy -->
+                <div class="refund-policy">
+                    <h2 class="policy-title">Chính sách hoàn tiền</h2>
+                    <div class="policy-grid">
+                        <div class="policy-item">
+                            <div class="policy-icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                    fill="none" stroke="currentColor" stroke-width="2">
+                                    <circle cx="12" cy="12" r="10" />
+                                    <path d="M16 8h-6a2 2 0 1 0 0 4h4a2 2 0 1 1 0 4H8" />
+                                    <path d="M12 18V6" />
+                                </svg>
+                            </div>
+                            <h3>Hoàn tiền nhanh chóng</h3>
+                            <p>Thời gian xử lý hoàn tiền từ 7-14 ngày làm việc</p>
+                        </div>
+                        <div class="policy-item">
+                            <div class="policy-icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                    fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                                </svg>
+                            </div>
+                            <h3>An toàn bảo mật</h3>
+                            <p>Thông tin tài khoản được bảo mật tuyệt đối</p>
+                        </div>
+                        <div class="policy-item">
+                            <div class="policy-icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                    fill="none" stroke="currentColor" stroke-width="2">
+                                    <path
+                                        d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72" />
+                                </svg>
+                            </div>
+                            <h3>Hỗ trợ 24/7</h3>
+                            <p>Đội ngũ hỗ trợ luôn sẵn sàng giúp đỡ bạn</p>
+                        </div>
+                        <div class="policy-item">
+                            <div class="policy-icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                    fill="none" stroke="currentColor" stroke-width="2">
+                                    <rect x="3" y="4" width="18" height="18" rx="2" ry="2" />
+                                    <line x1="16" y1="2" x2="16" y2="6" />
+                                    <line x1="8" y1="2" x2="8" y2="6" />
+                                    <line x1="3" y1="10" x2="21" y2="10" />
+                                </svg>
+                            </div>
+                            <h3>Minh bạch rõ ràng</h3>
+                            <p>Cập nhật trạng thái hoàn tiền real-time</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Modal Chính sách Hoàn tiền -->
+    <div id="refundPolicyModal"
+        style="display:none;position:fixed;inset:0;background:rgba(0,0,0,0.5);z-index:9999;align-items:center;justify-content:center;padding:20px">
+        <div
+            style="background:#fff;border-radius:16px;max-width:520px;width:100%;padding:32px;position:relative;max-height:80vh;overflow-y:auto">
+            <button onclick="document.getElementById('refundPolicyModal').style.display='none'"
+                style="position:absolute;top:16px;right:16px;background:none;border:none;cursor:pointer;font-size:24px;color:#6b7280;line-height:1">&times;</button>
+            <div style="display:flex;align-items:center;gap:12px;margin-bottom:20px">
+                <div
+                    style="width:44px;height:44px;background:linear-gradient(135deg,#005BAA,#1a7acc);border-radius:12px;display:flex;align-items:center;justify-content:center;flex-shrink:0">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none"
+                        stroke="#fff" stroke-width="2">
+                        <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                    </svg>
+                </div>
+                <h2 style="font-size:1.25rem;font-weight:700;color:#1f2937">Chính sách Hoàn Tiền VNPAY</h2>
+            </div>
+            <div style="border-top:1px solid #e5e7eb;padding-top:20px">
+                <div style="margin-bottom:16px">
+                    <h4 style="font-weight:600;color:#005BAA;margin-bottom:6px;display:flex;align-items:center;gap:8px">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="12" r="10" />
+                            <polyline points="12 6 12 12 16 14" />
+                        </svg>
+                        Thời gian xử lý
+                    </h4>
+                    <p style="color:#4b5563;font-size:0.9375rem">Hoàn tiền trong vòng <strong>7–14 ngày làm
+                            việc</strong> kể từ ngày tiếp nhận yêu cầu hợp lệ.</p>
+                </div>
+                <div style="margin-bottom:16px">
+                    <h4 style="font-weight:600;color:#005BAA;margin-bottom:6px;display:flex;align-items:center;gap:8px">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2">
+                            <rect x="1" y="4" width="22" height="16" rx="2" />
+                            <line x1="1" y1="10" x2="23" y2="10" />
+                        </svg>
+                        Phí hoàn tiền
+                    </h4>
+                    <p style="color:#4b5563;font-size:0.9375rem">Phí hoàn tiền tuỳ thuộc vào điều kiện vé và quy định
+                        của hãng hàng không. Vui lòng kiểm tra điều khoản vé trước khi gửi yêu cầu.</p>
+                </div>
+                <div style="margin-bottom:16px">
+                    <h4 style="font-weight:600;color:#005BAA;margin-bottom:6px;display:flex;align-items:center;gap:8px">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2">
+                            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                            <polyline points="9 12 11 14 15 10" />
+                        </svg>
+                        Hình thức hoàn tiền
+                    </h4>
+                    <p style="color:#4b5563;font-size:0.9375rem">Tiền được hoàn về <strong>tài khoản ngân hàng</strong>
+                        của quý khách đã đăng ký trong yêu cầu.</p>
+                </div>
+                <div style="margin-bottom:20px">
+                    <h4 style="font-weight:600;color:#005BAA;margin-bottom:6px;display:flex;align-items:center;gap:8px">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2">
+                            <path
+                                d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.08 3.18 2 2 0 0 1 4.11 1h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 8.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+                        </svg>
+                        Hỗ trợ
+                    </h4>
+                    <p style="color:#4b5563;font-size:0.9375rem">Liên hệ hotline <strong>0336498888</strong> hoặc email
+                        <strong>hotro@vnpay.vn</strong> để được hỗ trợ 24/7.</p>
+                </div>
+                <button onclick="document.getElementById('refundPolicyModal').style.display='none'"
+                    style="width:100%;padding:12px;background:linear-gradient(135deg,#005BAA,#1a7acc);color:#fff;border:none;border-radius:10px;font-size:1rem;font-weight:600;cursor:pointer">Tôi
+                    đã hiểu</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Notification -->
+    <div class="toast-container" id="toastContainer"></div>
+
+    <script src="js/main.js"></script>
+    <script src="js/refund.js"></script>
+    <script src="js/chat.js"></script>
+</body>
+
+</html>

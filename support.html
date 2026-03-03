@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, maximum-scale=5">
+    <meta name="description"
+        content="Hỗ trợ khách hàng VNPAY 24/7 - Gọi điện, email, chat trực tuyến. Câu hỏi thường gặp về đặt vé máy bay và hoàn tiền.">
+    <link rel="icon" href="https://stcd02206177151.cloud.edgevnpay.vn/assets/images/logo-icon/logo-primary.svg"
+        type="image/svg+xml">
+    <title>Hỗ trợ khách hàng | VNPAY</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/support.css">
+    <link rel="stylesheet" href="css/chat.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400;1,600&family=Roboto:wght@300;400;500;700&display=swap"
+        rel="stylesheet">
+    <style>
+        /* Screen-reader only utility */
+        .sr-only {
+            position: absolute;
+            width: 1px;
+            height: 1px;
+            padding: 0;
+            margin: -1px;
+            overflow: hidden;
+            clip: rect(0, 0, 0, 0);
+            white-space: nowrap;
+            border: 0;
+        }
+    </style>
+</head>
+
+<body>
+    <header class="header" id="header">
+        <div class="container">
+            <a href="index.html" class="logo">
+                <img src="https://stcd02206177151.cloud.edgevnpay.vn/assets/images/logo-icon/logo-primary.svg"
+                    alt="VNPAY Logo" class="logo-img">
+            </a>
+            <nav class="nav" id="nav">
+                <ul class="nav-list">
+                    <li><a href="index.html" class="nav-link">Trang chủ</a></li>
+                    <li><a href="news.html" class="nav-link">Tin tức</a></li>
+                    <li><a href="refund.html" class="nav-link">Hoàn tiền</a></li>
+                    <li><a href="support.html" class="nav-link active">Hỗ trợ</a></li>
+                </ul>
+            </nav>
+            <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <main class="support-main">
+        <div class="support-container">
+            <!-- Header -->
+            <div class="support-header">
+                <h1>Hỗ trợ khách hàng</h1>
+                <p>Chúng tôi luôn sẵn sàng hỗ trợ bạn 24/7</p>
+            </div>
+
+            <!-- Support Cards -->
+            <div class="support-grid">
+                <a href="tel:0336498888" class="support-card">
+                    <div class="support-icon phone">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+                            <path
+                                d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.08 3.18 2 2 0 0 1 4.11 1h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 8.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+                        </svg>
+                    </div>
+                    <h3>Gọi điện</h3>
+                    <p>Gọi điện trực tiếp với tổng đài viên</p>
+                    <span class="btn btn-primary">Gọi ngay</span>
+                </a>
+
+                <a href="mailto:hotro@vnpay.vn" class="support-card">
+                    <div class="support-icon email">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+                            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                            <polyline points="22,6 12,13 2,6" />
+                        </svg>
+                    </div>
+                    <h3>Email</h3>
+                    <p>Gửi email để được hỗ trợ chi tiết</p>
+                    <span class="btn btn-primary">Gửi email</span>
+                </a>
+
+                <div class="support-card" onclick="document.getElementById('chatWidgetBtn').click()">
+                    <div class="support-icon chat">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+                            <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" />
+                        </svg>
+                    </div>
+                    <h3>Chat trực tuyến</h3>
+                    <p>Chat với nhân viên hỗ trợ</p>
+                    <span class="btn btn-primary">Bắt đầu chat</span>
+                </div>
+            </div>
+
+            <!-- FAQ Section -->
+            <div class="faq-section">
+                <h2>Câu hỏi thường gặp</h2>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h4>Làm sao để đặt vé máy bay?</h4>
+                        <svg class="faq-toggle" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2">
+                            <polyline points="6 9 12 15 18 9" />
+                        </svg>
+                    </div>
+                    <div class="faq-answer">
+                        Để đặt vé máy bay, bạn truy cập trang đặt vé, chọn điểm đi, điểm đến, ngày bay và số lượng hành
+                        khách. Sau đó chọn chuyến bay phù hợp và hoàn tất thanh toán.
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h4>Làm sao yêu cầu hoàn tiền?</h4>
+                        <svg class="faq-toggle" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2">
+                            <polyline points="6 9 12 15 18 9" />
+                        </svg>
+                    </div>
+                    <div class="faq-answer">
+                        Bạn truy cập trang Hoàn tiền, điền đầy đủ thông tin vé máy bay và thông tin tài khoản ngân hàng.
+                        Chúng tôi sẽ xử lý yêu cầu trong vòng 7-14 ngày làm việc.
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h4>Thời gian hoàn tiền là bao lâu?</h4>
+                        <svg class="faq-toggle" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2">
+                            <polyline points="6 9 12 15 18 9" />
+                        </svg>
+                    </div>
+                    <div class="faq-answer">
+                        Thời gian xử lý hoàn tiền thường từ 7-14 ngày làm việc, tùy thuộc vào ngân hàng và điều kiện vé
+                        của bạn.
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h4>Các phương thức thanh toán được chấp nhận?</h4>
+                        <svg class="faq-toggle" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2">
+                            <polyline points="6 9 12 15 18 9" />
+                        </svg>
+                    </div>
+                    <div class="faq-answer">
+                        Chúng tôi chấp nhận nhiều phương thức thanh toán bao gồm: thẻ ATM nội địa, thẻ Visa/Mastercard,
+                        QR Code (VNPay, MoMo, ZaloPay), và chuyển khoản ngân hàng.
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h4>Làm sao kiểm tra trạng thái đặt vé?</h4>
+                        <svg class="faq-toggle" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2">
+                            <polyline points="6 9 12 15 18 9" />
+                        </svg>
+                    </div>
+                    <div class="faq-answer">
+                        Bạn có thể kiểm tra trạng thái đặt vé bằng cách liên hệ trực tiếp qua điện thoại hoặc email với
+                        mã đặt vé (PNR) được gửi qua email sau khi đặt vé thành công.
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h4>Có thể thay đổi thông tin vé sau khi đặt không?</h4>
+                        <svg class="faq-toggle" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2">
+                            <polyline points="6 9 12 15 18 9" />
+                        </svg>
+                    </div>
+                    <div class="faq-answer">
+                        Có thể thay đổi thông tin tùy theo điều kiện vé. Vui lòng liên hệ hotline để được hỗ trợ thay
+                        đổi. Một số vé có thể thay đổi miễn phí, một số khác sẽ có phí thay đổi.
+                    </div>
+                </div>
+            </div>
+
+            <!-- Contact Section -->
+            <div class="contact-section">
+                <h2>Liên hệ với chúng tôi</h2>
+
+                <div class="contact-methods">
+                    <div class="contact-method">
+                        <div class="contact-method-icon hotline">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+                                <path
+                                    d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.08 3.18 2 2 0 0 1 4.11 1h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 8.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+                            </svg>
+                        </div>
+                        <div class="contact-method-info">
+                            <h4>Hotline</h4>
+                            <p>Gọi điện thoại tư vấn</p>
+                            <a href="tel:0336498888">0336498888</a>
+                        </div>
+                    </div>
+
+                    <div class="contact-method">
+                        <div class="contact-method-icon mail">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+                                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                                <polyline points="22,6 12,13 2,6" />
+                            </svg>
+                        </div>
+                        <div class="contact-method-info">
+                            <h4>Email</h4>
+                            <p>Gửi email hỗ trợ</p>
+                            <a href="mailto:hotro@vnpay.vn">hotro@vnpay.vn</a>
+                        </div>
+                    </div>
+
+                    <div class="contact-method">
+                        <div class="contact-method-icon zalo">
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/9/93/Zalo_Logo.png" alt="Zalo"
+                                width="28" height="28" loading="lazy">
+                        </div>
+                        <div class="contact-method-info">
+                            <h4>Zalo</h4>
+                            <p>Nhắn tin qua Zalo</p>
+                            <a href="https://zalo.me/vnpay" target="_blank" rel="noopener noreferrer">VNPAY Support</a>
+                        </div>
+                    </div>
+
+                    <div class="contact-method">
+                        <div class="contact-method-icon facebook">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24"
+                                fill="currentColor">
+                                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" />
+                            </svg>
+                        </div>
+                        <div class="contact-method-info">
+                            <h4>Facebook</h4>
+                            <p>Theo dõi và nhắn tin</p>
+                            <a href="https://www.facebook.com/vnpay.vn" target="_blank" rel="noopener noreferrer">VNPAY
+                                Official</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="support-video-section">
+                    <h3>Video hướng dẫn liên hệ hỗ trợ</h3>
+                    <div class="support-video-wrapper">
+                        <iframe src="https://www.youtube.com/embed/ZGwoKwLPAcQ?rel=0&modestbranding=1"
+                            title="VNPAY - Hướng dẫn liên hệ hỗ trợ"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                            allowfullscreen></iframe>
+                    </div>
+                </div>
+
+                <div class="working-hours">
+                    <h4>Thời gian hoạt động</h4>
+                    <p>Hỗ trợ 24/7 - Luôn sẵn sàng phục vụ bạn</p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-main">
+            <div class="container">
+                <div class="footer-grid">
+                    <div class="footer-brand">
+                        <a href="index.html" class="footer-logo">
+                            <img src="https://stcd02206177151.cloud.edgevnpay.vn/assets/images/logo-icon/logo-primary.svg"
+                                alt="VNPAY Logo" class="footer-logo-img">
+                        </a>
+                        <p class="footer-description">
+                            Công ty Cổ phần Giải pháp Thanh toán Việt Nam (VNPAY) - Fintech hàng đầu trong lĩnh vực
+                            thanh toán điện tử tại Việt Nam.
+                        </p>
+                        <div class="footer-social">
+                            <a href="https://www.facebook.com/vnpay.vn" target="_blank" rel="noopener noreferrer"
+                                class="social-link" aria-label="Facebook">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"
+                                    fill="currentColor">
+                                    <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" />
+                                </svg>
+                            </a>
+                            <a href="https://zalo.me/vnpay" target="_blank" rel="noopener noreferrer"
+                                class="social-link" aria-label="Zalo">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"
+                                    fill="currentColor">
+                                    <path
+                                        d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 15h-2v-6h2v6zm-1-7c-.55 0-1-.45-1-1s.45-1 1-1 1 .45 1 1-.45 1-1 1zm5 7h-2v-3.5c0-1.38-1.12-2.5-2.5-2.5S8 12.12 8 13.5V17H6v-6h2v.93c.59-.68 1.45-1.08 2.4-1.08 1.74 0 3.1 1.41 3.1 3.15V17z" />
+                                </svg>
+                            </a>
+                            <a href="https://youtube.com/@vnpay" target="_blank" rel="noopener noreferrer"
+                                class="social-link" aria-label="YouTube">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"
+                                    fill="currentColor">
+                                    <path
+                                        d="M19.615 3.184c-3.604-.246-11.631-.245-15.23 0-3.897.266-4.356 2.62-4.385 8.816.029 6.185.484 8.549 4.385 8.816 3.6.245 11.626.246 15.23 0 3.897-.266 4.356-2.62 4.385-8.816-.029-6.185-.484-8.549-4.385-8.816zm-10.615 12.816v-8l8 3.993-8 4.007z" />
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="footer-links">
+                        <h4 class="footer-title">Dịch vụ</h4>
+                        <ul class="footer-list">
+                            <li><a href="news.html">Tin tức</a></li>
+                            <li><a href="refund.html">Hoàn tiền vé</a></li>
+                            <li><a href="support.html">Hỗ trợ</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="footer-links">
+                        <h4 class="footer-title">Liên kết nhanh</h4>
+                        <ul class="footer-list">
+                            <li><a href="index.html#about">Về chúng tôi</a></li>
+                            <li><a href="support.html">Liên hệ</a></li>
+                            <li><a href="https://vnpay.vn/chinh-sach-bao-mat/" target="_blank"
+                                    rel="noopener noreferrer">Chính sách bảo mật</a></li>
+                            <li><a href="https://vnpay.vn/dieu-khoan-su-dung/" target="_blank"
+                                    rel="noopener noreferrer">Điều khoản sử dụng</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="footer-contact">
+                        <h4 class="footer-title">Liên hệ</h4>
+                        <ul class="footer-contact-list">
+                            <li class="contact-row">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24"
+                                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round">
+                                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                                    <circle cx="12" cy="10" r="3" />
+                                </svg>
+                                <span>Tầng 8, số 22, phố Láng Hạ, Hà Nội</span>
+                            </li>
+                            <li class="contact-row">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24"
+                                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round">
+                                    <path
+                                        d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+                                </svg>
+                                <span>0336498888</span>
+                            </li>
+                            <li class="contact-row">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24"
+                                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round">
+                                    <path
+                                        d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                                    <polyline points="22,6 12,13 2,6" />
+                                </svg>
+                                <span>hotro@vnpay.vn</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <div class="footer-bottom-content">
+                    <p class="footer-copyright">&copy; 2025 VNPAY. Tất cả các quyền được bảo lưu.</p>
+                    <p class="footer-certificate">
+                        <strong>Giấy chứng nhận ĐKDN:</strong> 0102182292 - Ngày cấp lần đầu: 07/03/2007 - Nơi cấp: Sở
+                        kế hoạch và đầu tư Thành phố Hà Nội
+                    </p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/chat.js"></script>
+    <script>
+        // FAQ Toggle
+        document.querySelectorAll('.faq-question').forEach(question => {
+            question.addEventListener('click', () => {
+                const item = question.parentElement;
+                item.classList.toggle('active');
+            });
+        });
+    </script>
+</body>
+
+</html>
